@@ -4,7 +4,7 @@
 http://fews.wldelft.nl/schemas/version1.0/clientConfig.xsd">
 	<clientType>Operator Client</clientType>
 	<otherRootConfigFiles>
-		<name>fews-stable-202401-137166-patch.jar</name>
+		<name>fews-stable-202401-137739-patch.jar</name>
 		<name>oc_global.properties</name>
 		<name>oc_clientConfig.xml</name>
 	</otherRootConfigFiles>
