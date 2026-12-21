@@ -3,7 +3,7 @@
 http://fews.wldelft.nl/schemas/version1.0/clientConfig.xsd">
 	<clientType>Forecasting Shell</clientType>
 	<otherRootConfigFiles>
-		<name>fews-stable-202401-137166-patch.jar</name>
+		<name>fews-stable-202401-137739-patch.jar</name>
 		<name>linux_fss_global.properties</name>
 		<name>linux_fss_clientConfig.xml</name>
 	</otherRootConfigFiles>
