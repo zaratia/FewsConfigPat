@@ -1,10 +1,14 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!-- edited with XMLSpy v2014 rel. 2 sp1 (http://www.altova.com) by Afdeling ICT (Stichting Deltares) -->
 <timeSeriesDisplay xmlns="http://www.wldelft.nl/fews" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.wldelft.nl/fews http://fews.wldelft.nl/schemas/version1.0/timeSeriesDisplay.xsd" version="1.0">
-	<generalDisplayConfig>
+	<!--generalDisplayConfig>
 		<legendTextFunction>%PARAMETER_NAME%</legendTextFunction>
-	</generalDisplayConfig>
+	</generalDisplayConfig-->
 	<defaultViewPeriod unit="day" start="-5" end="5"/>
+	<legend>
+		<placement>right</placement>
+		<qualifiers>showAll</qualifiers>
+	</legend>
 	<classBreaks>
 		<classBreaks id="Class.Precipitation">
 			<color color="white" opaquenessPercentage="30" lowerValue="0"/>
